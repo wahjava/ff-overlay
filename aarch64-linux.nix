@@ -6,10 +6,10 @@ self: super: let
   };
 in {
   firefox-stable = let
-    version = "161.0";
+    version = "161.0.1";
     sources = {
-      url = "https://download.cdn.mozilla.net/pub/firefox/releases/161.0/linux-aarch64/en-US/firefox-161.0.tar.xz";
-      sha512 = "a4689c3cdd88e240db36c6cca06a1c3411568a4a0c1c6ce9944d939e8c7ad78cb42eaea049bffecfc4b49fa6f55467f64529775c471a6736d0fad30fa733da63";
+      url = "https://download.cdn.mozilla.net/pub/firefox/releases/161.0.1/linux-aarch64/en-US/firefox-161.0.1.tar.xz";
+      sha512 = "9d2b499b1975f44e3a3d0267fc0fef1e5baae1ed5a6230d534d8aba8b3265b255dddbb798f2fbd4469e6df489f3a7047fc475b5e78026a60f271a93d520e4d47";
     };
   in
     super.wrapFirefox ((self.firefox-bin-unwrapped.override {
@@ -22,7 +22,7 @@ in {
     version = "153.8.0esr";
     sources = {
       url = "https://download.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/linux-aarch64/en-US/firefox-153.8.0esr.tar.xz";
-      sha512 = "a4689c3cdd88e240db36c6cca06a1c3411568a4a0c1c6ce9944d939e8c7ad78cb42eaea049bffecfc4b49fa6f55467f64529775c471a6736d0fad30fa733da63";
+      sha512 = "9d2b499b1975f44e3a3d0267fc0fef1e5baae1ed5a6230d534d8aba8b3265b255dddbb798f2fbd4469e6df489f3a7047fc475b5e78026a60f271a93d520e4d47";
     };
   in
     super.wrapFirefox ((self.firefox-bin-unwrapped.override {
@@ -32,10 +32,10 @@ in {
     }).overrideAttrs (old: {src = super.fetchurl sources;}))
     common;
   firefox-devel = let
-    version = "162.0b4";
+    version = "162.0b5";
     sources = {
-      url = "https://download.cdn.mozilla.net/pub/firefox/releases/162.0b4/linux-aarch64/en-US/firefox-162.0b4.tar.xz";
-      sha512 = "24a7eabe761dbdb3598ea08229730c0a9f1e085d0f311d1f39a01c6a6baac21de0c5245bec7339afb9ab7467d4d81b990797d4de52254e65420c616197366bb0";
+      url = "https://download.cdn.mozilla.net/pub/firefox/releases/162.0b5/linux-aarch64/en-US/firefox-162.0b5.tar.xz";
+      sha512 = "a5227bd0a929e281f6f09b9a51d0ec547e05471fcbccc2ed06c774f1f9d25c4a4b4d6d40727eb43454fe80f188e27121a84ea285d0daf0d16e98019e6b5b6c03";
     };
   in
     super.wrapFirefox ((self.firefox-bin-unwrapped.override {
