@@ -6,10 +6,10 @@ self: super: let
   };
 in {
   firefox-stable = let
-    version = "162.0";
+    version = "162.0.1";
     sources = {
-      url = "https://download.cdn.mozilla.net/pub/firefox/releases/162.0/linux-aarch64/en-US/firefox-162.0.tar.xz";
-      sha512 = "8da6b61411aed90d27de5395ff4b36e21f0b804deb7d9c6c5739229ed707e78f9723bf50af96f264ec86d9a0b48ab06beac7f4545ba327e009dc90fc67f4c707";
+      url = "https://download.cdn.mozilla.net/pub/firefox/releases/162.0.1/linux-aarch64/en-US/firefox-162.0.1.tar.xz";
+      sha512 = "e3f44ff26292182af244bd2f40edb5848b571e370fe9a2cc4be018c11f1eb747232a9295000f231d2410142936c9d6965e0bdfbb15f65a52146d795c18e35832";
     };
   in
     super.wrapFirefox ((self.firefox-bin-unwrapped.override {
@@ -22,7 +22,7 @@ in {
     version = "153.9.0esr";
     sources = {
       url = "https://download.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/linux-aarch64/en-US/firefox-153.9.0esr.tar.xz";
-      sha512 = "8da6b61411aed90d27de5395ff4b36e21f0b804deb7d9c6c5739229ed707e78f9723bf50af96f264ec86d9a0b48ab06beac7f4545ba327e009dc90fc67f4c707";
+      sha512 = "e3f44ff26292182af244bd2f40edb5848b571e370fe9a2cc4be018c11f1eb747232a9295000f231d2410142936c9d6965e0bdfbb15f65a52146d795c18e35832";
     };
   in
     super.wrapFirefox ((self.firefox-bin-unwrapped.override {
