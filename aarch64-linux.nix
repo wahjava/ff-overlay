@@ -32,10 +32,10 @@ in {
     }).overrideAttrs (old: {src = super.fetchurl sources;}))
     common;
   firefox-devel = let
-    version = "163.0b5";
+    version = "163.0b6";
     sources = {
-      url = "https://download.cdn.mozilla.net/pub/firefox/releases/163.0b5/linux-aarch64/en-US/firefox-163.0b5.tar.xz";
-      sha512 = "a6f42f2f333592f36bf2257bf2bc4496413c6677c32d7a52fff8105e37ffb22e4548ed903dabebc8607861f7568a7db908d5ef728365ef2fdbd2581670447521";
+      url = "https://download.cdn.mozilla.net/pub/firefox/releases/163.0b6/linux-aarch64/en-US/firefox-163.0b6.tar.xz";
+      sha512 = "a33318aa96fbcd78e277271b6d7b42013556a5cad34ab493f493d2d29ab230952295b1c685284a7369daa494cb2150a1d6fed171f7757c4969d64a5b5871043f";
     };
   in
     super.wrapFirefox ((self.firefox-bin-unwrapped.override {
